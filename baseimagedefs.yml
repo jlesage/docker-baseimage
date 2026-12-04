@@ -17,6 +17,13 @@ baseimage:
     for any long-lived application.
   gui: false
   history:
+    - version: 3.11.15
+      date: 2026-12-04
+      changes:
+        added:
+          - 'Image based on Alpine 3.25.'
+        removed:
+          - 'Image based on Alpine 3.18 (reached end of support on 2025-05-09).'
     - version: 3.11.14
       date: 2026-12-03
       changes:
