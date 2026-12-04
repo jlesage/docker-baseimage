@@ -67,6 +67,7 @@ This baseimage is available for multiple Linux distributions:
 | [Alpine 3.22]      | alpine-3.22-vX.Y.Z    | [![](https://img.shields.io/docker/image-size/jlesage/baseimage/alpine-3.22-v3?style=for-the-badge)](#)  |
 | [Alpine 3.23]      | alpine-3.23-vX.Y.Z    | [![](https://img.shields.io/docker/image-size/jlesage/baseimage/alpine-3.23-v3?style=for-the-badge)](#)  |
 | [Alpine 3.24]      | alpine-3.24-vX.Y.Z    | [![](https://img.shields.io/docker/image-size/jlesage/baseimage/alpine-3.24-v3?style=for-the-badge)](#)  |
+| [Alpine 3.25]      | alpine-3.25-vX.Y.Z    | [![](https://img.shields.io/docker/image-size/jlesage/baseimage/alpine-3.25-v3?style=for-the-badge)](#)  |
 | [Debian 12]        | debian-12-vX.Y.Z      | [![](https://img.shields.io/docker/image-size/jlesage/baseimage/debian-12-v3?style=for-the-badge)](#)    |
 | [Debian 13]        | debian-13-vX.Y.Z      | [![](https://img.shields.io/docker/image-size/jlesage/baseimage/debian-13-v3?style=for-the-badge)](#)    |
 | [Ubuntu 18.04 LTS] | ubuntu-18.04-vX.Y.Z   | [![](https://img.shields.io/docker/image-size/jlesage/baseimage/ubuntu-18.04-v3?style=for-the-badge)](#) |
@@ -93,6 +94,7 @@ details.
 [Alpine 3.22]: https://alpinelinux.org/posts/Alpine-3.22.0-released.html
 [Alpine 3.23]: https://alpinelinux.org/posts/Alpine-3.23.0-released.html
 [Alpine 3.24]: https://alpinelinux.org/posts/Alpine-3.24.0-released.html
+[Alpine 3.25]: https://alpinelinux.org/posts/alpine-3.25.0-released/
 [Debian 12]: https://www.debian.org/releases/bookworm/
 [Debian 13]: https://www.debian.org/releases/trixie/
 [Ubuntu 18.04 LTS]: http://releases.ubuntu.com/18.04/
