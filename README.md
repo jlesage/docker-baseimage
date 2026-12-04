@@ -60,7 +60,6 @@ This baseimage is available for multiple Linux distributions:
 
 | Linux Distribution | Docker Image Tag      | Size |
 |--------------------|-----------------------|------|
-| [Alpine 3.18]      | alpine-3.18-vX.Y.Z    | [![](https://img.shields.io/docker/image-size/jlesage/baseimage/alpine-3.18-v3?style=for-the-badge)](#)  |
 | [Alpine 3.19]      | alpine-3.19-vX.Y.Z    | [![](https://img.shields.io/docker/image-size/jlesage/baseimage/alpine-3.19-v3?style=for-the-badge)](#)  |
 | [Alpine 3.20]      | alpine-3.20-vX.Y.Z    | [![](https://img.shields.io/docker/image-size/jlesage/baseimage/alpine-3.20-v3?style=for-the-badge)](#)  |
 | [Alpine 3.21]      | alpine-3.21-vX.Y.Z    | [![](https://img.shields.io/docker/image-size/jlesage/baseimage/alpine-3.21-v3?style=for-the-badge)](#)  |
@@ -87,7 +86,6 @@ Docker image tags follow this structure:
 View all available tags on [Docker Hub] or check the [Releases] page for version
 details.
 
-[Alpine 3.18]: https://alpinelinux.org/posts/Alpine-3.18.0-released.html
 [Alpine 3.19]: https://alpinelinux.org/posts/Alpine-3.19.0-released.html
 [Alpine 3.20]: https://alpinelinux.org/posts/Alpine-3.20.0-released.html
 [Alpine 3.21]: https://alpinelinux.org/posts/Alpine-3.21.0-released.html
