@@ -17,7 +17,8 @@ case "${ID}" in
     alpine)
         echo "setting packages mirror to '${PACKAGES_MIRROR}'..."
         cp -a /defaults/repositories /etc/apk/repositories
-        sed-patch "s|^https://dl-cdn.alpinelinux.org/alpine/|${PACKAGES_MIRROR}/|g" /etc/apk/repositories
+        sed-patch "s|^https://dl-cdn.alpinelinux.org/alpine/|${PACKAGES_MIRROR}/|g" /etc/apk/repositories ||
+            sed-patch "s|^https://cdn.alpinelinux.org/|${PACKAGES_MIRROR}/|g" /etc/apk/repositories
         ;;
     debian)
         echo "setting packages mirror to '${PACKAGES_MIRROR}'..."
